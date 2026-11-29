@@ -7,7 +7,8 @@ description: "For more than a century, many practitioners and researchers have a
 links:
   - label: "Publisher Page (Open Access)"
     url: "https://doi.org/10.1016/j.cities.2024.105350"
-  - label: "Short Summary (The Conversation)"
+media:
+  - label: "The Conversation (August 13, 2024): Municipal Politicians Claim to Be Ideological Moderates. Is It True?"
     url: "https://theconversation.com/municipal-politicians-claim-to-be-ideological-moderates-is-it-true-236471"
 ---
 
