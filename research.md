@@ -170,7 +170,7 @@ layout: default
 
 ## Working Papers
 
-- Lucas, Jack, Lior Sheffer, and Christian Breunig. "[Much of Politicians’ Perceptual Error Is Domain-General Processing of Proportions](/papers/lucas2026/)." Currently under review.
+- Lucas, Jack, Lior Sheffer, and Christian Breunig. "[Much of Politicians’ Perceptual Error Is Domain-General Processing of Proportions](/papers/lucas2026/)." _Working Paper_{:.journal}.
 
 </div>
 
@@ -199,7 +199,7 @@ layout: default
 
 ### Working Papers
 
-- Lucas, Jack, Lior Sheffer, and Christian Breunig. "[Much of Politicians’ Perceptual Error Is Domain-General Processing of Proportions](/papers/lucas2026/)." Currently under review.
+- Lucas, Jack, Lior Sheffer, and Christian Breunig. "[Much of Politicians’ Perceptual Error Is Domain-General Processing of Proportions](/papers/lucas2026/)." _Working Paper_{:.journal}.
 
 </div>
 

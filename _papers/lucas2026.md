@@ -2,7 +2,7 @@
 layout: paper
 title: "Much of Politicians’ Perceptual Error Is Domain-General Processing of Proportions"
 authors: "Jack Lucas, Lior Sheffer, and Christian Breunig"
-citation: "Lucas, Jack, Lior Sheffer, and Christian Breunig. 2026. \"Much of Politicians’ Perceptual Error Is Domain-General Processing of Proportions.\" Working paper, currently under review."
+citation: "Lucas, Jack, Lior Sheffer, and Christian Breunig. 2026. \"Much of Politicians’ Perceptual Error Is Domain-General Processing of Proportions.\" _Working Paper_."
 description: "Elected politicians make frequent judgments about their constituents: who they are, what they care about, and where they stand on the issues of the day. While politicians rely on these perceptions about their constituents when enacting policy, advocating for their constituents, and communicating with the public, research has documented large and pervasive errors in politicians’ perceptions. Attempts to explain these errors with reference to politicians’ experience, personal skill, or institutional positions have invariably failed."
 links:
   - label: "Working Paper with Supplementary Material (PDF)"
