@@ -55,11 +55,14 @@ layout: default
 
 ### Forthcoming
 
+- Ahmad, Laiba, Justin Eng, Nathan Garofalo, Chris Jappert, Vipasna Nangal, Asha Nenshi Nathoo, Ahmed Salem, Stefan Vukovic, Sandra Wright, and Jack Lucas. Forthcoming. "Do 311 Service Request Systems Increase Responsiveness? Results of a Field Experiment." _Canadian Journal of Urban Research_{:.journal}.
+  - _Co-authored with students in Political Science 425 (Winter 2025) as part of an embedded research experience assignment._
 - Borwein, Sophie, Jack Lucas, and Bradley Wood-MacLean. Forthcoming. "[Place Consciousness and Voting in Canada](/papers/borwein2026/)." _Canadian Journal of Political Science_{:.journal}.
 - Dias, Nicholas, Jack Lucas, and Lior Sheffer. Forthcoming. "[Beyond the Mean: How Thinking About the Distribution of Public Opinions Reduces Politicians' Perceptual Errors](/papers/dias2026/)." _Political Science Research and Methods._{:.journal}
 - Ferland, Benjamin and Jack Lucas. Forthcoming. "[Mass-Elite Congruence in Canada: A Study of Federal Candidates](/papers/ferland2026/)." _Canadian Journal of Political Science_{:.journal}.
 - Lucas, Jack, Lior Sheffer, and Noam Titelman. Forthcoming. "[Do Politicians’ Errors in Understanding Public Opinion Persist When They Encounter Individual Constituents?](/papers/lucas2026c/)" _American Political Science Review_{:.journal}.
 - Lucas, Jack, R. Michael McGregor, Feodor Snagovsky, and Jared Wesley. Forthcoming. "[Do Municipal Voters Punish Partisan Candidates? Evidence from a Newly Partisan Municipal Election](/papers/lucas2026b/)." _Political Science Research and Methods_{:.journal}.
+- Rancourt, Marc-Antoine, Jack Lucas, Alison Smith, and Gabriel Eidelman. Forthcoming. "What Matters Now? Local Policy Priorities in Canadian Cities." _Canadian Public Administration_{:.journal}.
 - Rivard, Alex B. and Jack Lucas. Forthcoming. "[Do Local Politicians Share Their Constituents’ Attitudes on Housing Policy?](/papers/rivard2026/)" _Cities_{:.journal}.
 - Vanhooren, Shanaya, Jack Lucas, and Sandra Breux. Forthcoming. "[Municipal Issue Publics](/papers/vanhooren2026/)." _Urban Affairs Review_{:.journal}. 
 
@@ -212,6 +215,7 @@ layout: default
 
 ## Municipal Ideology / Policy Attitudes / Spatial Voting
 
+- Rancourt, Marc-Antoine, Jack Lucas, Alison Smith, and Gabriel Eidelman. Forthcoming. "What Matters Now? Local Policy Priorities in Canadian Cities." _Canadian Public Administration_{:.journal}.
 - Vanhooren, Shanaya, Jack Lucas, and Sandra Breux. Forthcoming. "[Municipal Issue Publics](/papers/vanhooren2026/)." _Urban Affairs Review_{:.journal}. 
 - Lucas, Jack, Martin Horak, Shanaya Vanhooren, and David A. Armstrong II. 2026. "[Geographic Proximity Dampens Ideological Policy Disagreement in Urban Politics](/papers/lucas2026a/)." _Nature Cities_{:.journal} 3 (6): 514-522.
 - McPherson, Carter, Jack Lucas, and R. Michael McGregor. 2025. "[Issue Accountability in Non-Partisan Municipalities: A Case Study](/papers/mcpherson2025/)." _Urban Affairs Review_{:.journal}. 61 (3): 932–951.
@@ -231,6 +235,8 @@ layout: default
 
 ## Urban Political Development and Municipal Governance
 
+- Ahmad, Laiba, Justin Eng, Nathan Garofalo, Chris Jappert, Vipasna Nangal, Asha Nenshi Nathoo, Ahmed Salem, Stefan Vukovic, Sandra Wright, and Jack Lucas. Forthcoming. "Do 311 Service Request Systems Increase Responsiveness? Results of a Field Experiment." _Canadian Journal of Urban Research_{:.journal}.
+  - _Co-authored with students in Political Science 425 (Winter 2025) as part of an embedded research experience assignment._
 - Lucas, Jack. 2026. "[Institutional Change as Urban Theory: The Fall of At-Large Politics in Calgary, Alberta.](/papers/lucas2026d/)" _Urban History Review_{:.journal} 54(1): 37-53.
 - Horak, Martin, Jack Lucas, and Zack Taylor, Eds. 2025. _[City Politics in Canada: Forty Years of Continuity and Change](https://utorontopress.com/9781487569334/city-politics-in-canada/)._ Toronto: University of Toronto Press.
 - Lucas, Jack. 2025. "[Calgary](/papers/lucas2025b/)." In Horak, Martin, Jack Lucas, and Zack Taylor, Eds. _City Politics in Canada_. Toronto: University of Toronto Press.
