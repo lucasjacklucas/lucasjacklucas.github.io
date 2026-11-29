@@ -168,6 +168,10 @@ layout: default
 - Lucas, Jack. 2013. "[Berlin, Ontario in the Age of the ABC.](https://www.erudit.org/en/journals/uhr/2013-v41-n2-uhr0557/1015378ar/)" _Urban History Review_{:.journal} 41(2): 19-42.
 - Lucas, Jack. 2013. "[A Century of Political Science in Canada.](https://www.utpjournals.press/doi/abs/10.3138/jcs.47.2.89)" _Journal of Canadian Studies_{:.journal} 47(2): 89-118. [paper]
 
+## Working Papers
+
+- Lucas, Jack, Lior Sheffer, and Christian Breunig. "[Much of Politicians’ Perceptual Error Is Domain-General Processing of Proportions](/papers/lucas2026/)." Currently under review.
+
 </div>
 
 <div id="theories" class="pub-section" markdown="1">
