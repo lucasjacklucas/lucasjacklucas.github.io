@@ -1,8 +1,8 @@
 ---
 layout: paper
 title: "Women's Representation in Canadian Municipalities"
-authors: "Alexandra Artiles, Sandra Breux, Meagan Cloutier, Susan Franceschet, and Jack Lucas"
-citation: "Artiles, Alexandra, Sandra Breux, Meagan Cloutier, Susan Franceschet, and Jack Lucas. 2024. \"Women's Representation in Canadian Municipalities.\" _Urban Affairs Review_ 60 (5): 1577–1593."
+authors: "Alexandra Artiles, Susan Franceschet, Jack Lucas, Sandra Breux, and Meagan Cloutier"
+citation: "Artiles, Alexandra, Susan Franceschet, Jack Lucas, Sandra Breux, and Meagan Cloutier. 2024. \"Women's Representation in Canadian Municipalities.\" _Urban Affairs Review_ 60 (5): 1577–1593."
 description: "This research note uses a new and comprehensive data set of 22,333 municipal elected positions in 3,363 municipalities across Canada to provide a systematic analysis of women's presence in municipal office."
 links:
   - label: "Publisher Page (Open Access)"
