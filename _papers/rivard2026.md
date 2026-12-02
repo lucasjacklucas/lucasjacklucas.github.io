@@ -2,7 +2,7 @@
 layout: paper
 title: "Do Local Politicians Share Their Constituents’ Attitudes on Housing Policy?"
 authors: "Alex B. Rivard and Jack Lucas"
-citation: "Rivard, Alex B. and Jack Lucas. 2026. \"Do Local Politicians Share Their Constituents’ Attitudes on Housing Policy?\" _Cities_: 107529."
+citation: "Rivard, Alex B. and Jack Lucas. Forthcoming. \"Do Local Politicians Share Their Constituents’ Attitudes on Housing Policy?\" _Cities_."
 description: "In this paper, we combine a nationally representative survey of Canadians with a survey of more than 700 mayors and councillors in municipalities across Canada to explore (a) the extent to which politicians align with their constituents in their housing policy attitudes and (b) the extent to which politicians' views are more representative of more privileged local residents, such as homeowners."
 links:
   - label: "Publisher Page (Open Access)"
