@@ -2,7 +2,7 @@
 layout: paper
 title: "Place Consciousness and Voting in Canada"
 authors: "Sophie Borwein, Jack Lucas, and Bradley Wood-MacLean"
-citation: "Borwein, Sophie, Jack Lucas, and Bradley Wood-MacLean. Forthcoming. \"Place Consciousness and Voting in Canada.\" _Canadian Journal of Political Science_."
+citation: "Borwein, Sophie, Jack Lucas, and Bradley Wood-MacLean. 2026. \"Place Consciousness and Voting in Canada.\" _Canadian Journal of Political Science_ 59 (4): 852-865."
 description: "Building on Cramer’s (2016) foundational work on rural consciousness, we measure place consciousness in Canada as a unified construct capturing both in-group place identification and out-group place resentment."
 links:
   - label: "Publisher Page (Open Access)"

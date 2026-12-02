@@ -57,20 +57,20 @@ layout: default
 
 - Ahmad, Laiba, Justin Eng, Nathan Garofalo, Chris Jappert, Vipasna Nangal, Asha Nenshi Nathoo, Ahmed Salem, Stefan Vukovic, Sandra Wright, and Jack Lucas. Forthcoming. "Do 311 Service Request Systems Increase Responsiveness? Results of a Field Experiment." _Canadian Journal of Urban Research_{:.journal}.
   - _Co-authored with students in Political Science 425 (Winter 2025) as part of an embedded research experience assignment._
-- Borwein, Sophie, Jack Lucas, and Bradley Wood-MacLean. Forthcoming. "[Place Consciousness and Voting in Canada](/papers/borwein2026/)." _Canadian Journal of Political Science_{:.journal}.
 - Dias, Nicholas, Jack Lucas, and Lior Sheffer. Forthcoming. "[Beyond the Mean: How Thinking About the Distribution of Public Opinions Reduces Politicians' Perceptual Errors](/papers/dias2026/)." _Political Science Research and Methods._{:.journal}
 - Ferland, Benjamin and Jack Lucas. Forthcoming. "[Mass-Elite Congruence in Canada: A Study of Federal Candidates](/papers/ferland2026/)." _Canadian Journal of Political Science_{:.journal}.
 - Lucas, Jack, Lior Sheffer, and Noam Titelman. Forthcoming. "[Do Politicians’ Errors in Understanding Public Opinion Persist When They Encounter Individual Constituents?](/papers/lucas2026c/)" _American Political Science Review_{:.journal}.
 - Lucas, Jack, R. Michael McGregor, Feodor Snagovsky, and Jared Wesley. Forthcoming. "[Do Municipal Voters Punish Partisan Candidates? Evidence from a Newly Partisan Municipal Election](/papers/lucas2026b/)." _Political Science Research and Methods_{:.journal}.
 - Rancourt, Marc-Antoine, Jack Lucas, Alison Smith, and Gabriel Eidelman. Forthcoming. "What Matters Now? Local Policy Priorities in Canadian Cities." _Canadian Public Administration_{:.journal}.
-- Rivard, Alex B. and Jack Lucas. Forthcoming. "[Do Local Politicians Share Their Constituents’ Attitudes on Housing Policy?](/papers/rivard2026/)" _Cities_{:.journal}.
 - Vanhooren, Shanaya, Jack Lucas, and Sandra Breux. Forthcoming. "[Municipal Issue Publics](/papers/vanhooren2026/)." _Urban Affairs Review_{:.journal}. 
 
 ### 2026
 
+- Borwein, Sophie, Jack Lucas, and Bradley Wood-MacLean. 2026. "[Place Consciousness and Voting in Canada](/papers/borwein2026/)." _Canadian Journal of Political Science_{:.journal} 59 (4): 852-865.
 - Hayes, Helen, R. Michael McGregor, Laura Stephenson, Jack Lucas, and Cameron D. Anderson. 2026. "[Understanding Public Support for Electoral Reform in Ontario, Canada](/papers/hayes2026/)." _Election Law Journal_{:.journal} 25 (1): 5-18.
 - Lucas, Jack, Martin Horak, Shanaya Vanhooren, and David A. Armstrong II. 2026. "[Geographic Proximity Dampens Ideological Policy Disagreement in Urban Politics](/papers/lucas2026a/)." _Nature Cities_{:.journal} 3 (6): 514-522.
 - Lucas, Jack. 2026. "[Institutional Change as Urban Theory: The Fall of At-Large Politics in Calgary, Alberta.](/papers/lucas2026d/)" _Urban History Review_{:.journal} 54(1): 37-53.
+- Rivard, Alex B. and Jack Lucas. 2026. "[Do Local Politicians Share Their Constituents’ Attitudes on Housing Policy?](/papers/rivard2026/)" _Cities_{:.journal}: 107529.
 
 ### 2025
 
@@ -191,7 +191,7 @@ layout: default
 - Lucas, Jack, Lior Sheffer, and Noam Titelman. Forthcoming. "[Do Politicians’ Errors in Understanding Public Opinion Persist When They Encounter Individual Constituents?](/papers/lucas2026c/)" _American Political Science Review_{:.journal}. 
 - Dias, Nicholas, Jack Lucas, and Lior Sheffer. Forthcoming. "[Beyond the Mean: How Thinking About the Distribution of Public Opinions Reduces Politicians' Perceptual Errors](/papers/dias2026/)." _Political Science Research and Methods._{:.journal}
 - Ferland, Benjamin and Jack Lucas. Forthcoming. "[Mass-Elite Congruence in Canada: A Study of Federal Candidates](/papers/ferland2026/)." _Canadian Journal of Political Science_{:.journal}.
-- Rivard, Alex B. and Jack Lucas. Forthcoming. "[Do Local Politicians Share Their Constituents’ Attitudes on Housing Policy?](/papers/rivard2026/)" _Cities_{:.journal}.
+- Rivard, Alex B. and Jack Lucas. 2026. "[Do Local Politicians Share Their Constituents’ Attitudes on Housing Policy?](/papers/rivard2026/)" _Cities_{:.journal}: 107529.
 - Lucas, Jack, Lior Sheffer, and Peter Loewen. 2025. "[Pathways to Substantive Representation: Policy Congruence and Policy Knowledge Among Canadian Local Politicians](/papers/lucas2025a/)." _Political Behavior_{:.journal} 47: 1113–1132.
 - Lucas, Jack and Lior Sheffer. 2025. "[What Explains Elite Affective Polarization? Evidence from Canadian Politicians](/papers/lucas2025c/)." _Political Psychology_{:.journal} 46 (1): 71-84.
 - Franceschet, Susan, Jack Lucas, and Erica Rayment. 2024. "[Do Women Politicians Know More about Women's Policy Preferences? Evidence from Canada](/papers/franceschet2024/)." _Politics & Gender_{:.journal} 20 (3): 579-597.
@@ -207,7 +207,7 @@ layout: default
 
 ## Urban-Rural Divides and Place-Based Politics
 
-- Borwein, Sophie, Jack Lucas, and Bradley Wood-MacLean. Forthcoming. "[Place Consciousness and Voting in Canada](/papers/borwein2026/)." _Canadian Journal of Political Science_{:.journal}.
+- Borwein, Sophie, Jack Lucas, and Bradley Wood-MacLean. 2026. "[Place Consciousness and Voting in Canada](/papers/borwein2026/)." _Canadian Journal of Political Science_{:.journal} 59 (4): 852-865.
 - Borwein, Sophie, Jack Lucas, Tyler Romualdi, Zack Taylor, David Armstrong, and Katie McCoy. 2025. "[Urban-Rural Policy Disagreement](/papers/borwein2025a/)." _European Journal of Political Research_{:.journal} 64 (4): 1827-1848.
 - Borwein, Sophie and Jack Lucas. 2025. "[Place Types](/papers/borwein2025/)." _Canadian Journal of Political Science_{:.journal} 58 (2): 380-396.
 - Borwein, Sophie, Jack Lucas, and Cameron Anderson. 2024. "[Lay Theories of Place Effects](/papers/borwein2024/)." _Political Psychology_{:.journal} 45 (6): 1069-1086.
